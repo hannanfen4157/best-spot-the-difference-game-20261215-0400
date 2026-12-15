@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Lanterns — Spot the Difference</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; min-height: 100%;
+    background: #10131f radial-gradient(1100px 620px at 50% -10%, #27304f 0%, #10131f 62%);
+    color: #f4ecd8; font-family: Georgia, "Times New Roman", serif;
+  }
+  main { max-width: 1300px; margin: 0 auto; padding: 14px 10px 20px; text-align: center; }
+  canvas {
+    width: min(1280px, 98vw); height: auto; display: block; margin: 0 auto;
+    border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(244,236,216,.14);
+    cursor: crosshair; touch-action: manipulation; background: #171b2c;
+  }
+  p.help { margin: 10px 0 0; font-size: 15px; color: #c9c2ab; letter-spacing: .02em; }
+  p.help b { color: #ffd97a; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="stage" width="1280" height="720" aria-label="Twin Lanterns spot the difference game"></canvas>
+  <p class="help">Click a difference in either picture &nbsp;·&nbsp; <b>H</b> hint &nbsp;·&nbsp; <b>←→↑↓</b> move the lens, <b>Enter</b> mark &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart level &nbsp;·&nbsp; <b>M</b> mute</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
